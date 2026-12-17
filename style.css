@@ -1092,3 +1092,26 @@ span {
     opacity: 1;
     transform: translateY(0);
 }
+
+.resume {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.resume-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    background: #8b5cf6;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.resume-btn:hover {
+    background: #06b6d4;
+    box-shadow: 0 0 15px #06b6d4;
+}
+
